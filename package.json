@@ -5,8 +5,8 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
-    "build:pages": "ng build --base-href=/wedding-invitation/",
-    "deploy": "npm run build:pages && npx angular-cli-ghpages -d dist/wedding-invitation -r https://github.com/jv-62/wedding-invitation.git -b gh-pages",
+    "build:pages": "ng build --base-href=/",
+    "deploy": "npm run build:pages && npx angular-cli-ghpages -d dist/wedding-invitation -r https://github.com/jv-62/kevalwedsmaitri.git -b gh-pages",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },

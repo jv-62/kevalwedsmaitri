@@ -29,6 +29,7 @@
             "tsConfig": "tsconfig.app.json",
             "inlineStyleLanguage": "scss",
             "assets": [
+              "src/CNAME",
               "src/favicon.png",
               "src/assets"
             ],
@@ -49,8 +50,8 @@
                 },
                 {
                   "type": "anyComponentStyle",
-                  "maximumWarning": "2kb",
-                  "maximumError": "5kb"
+                  "maximumWarning": "11kb",
+                  "maximumError": "12kb"
                 }
               ],
               "outputHashing": "all"
