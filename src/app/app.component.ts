@@ -52,12 +52,12 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       symbol: 'ॐ',
       title: '|| मंगल मंत्र ||',
       lines: [
-        'केवलानन्ददात्रे च, मैत्रीभावप्रदायिने ।',
-        'विघ्नहर्त्रे नमस्तुभ्यं, मङ्गलं कुरु सर्वदा ॥',
+        'केवलं सत्यं मैत्री च, हृदये वसताम् सदा ।',
+        'श्रीगणेशकृपायाश्च, मङ्गलं भवतु ध्रुवम् ॥',
       ],
       translation: [
-        'Salutations to you, remover of obstacles, giver of pure bliss (Keval) &',
-        'The spirit of friendship (Maitri); grant auspiciousness always',
+        'May purity, truth, and friendship always dwell in the heart',
+        'by Shri Ganesha’s grace, let auspiciousness be assured.',
       ],
     },
     invitation: {
@@ -154,9 +154,19 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
   festivities = [
     {
       date: '1st Feb 2027',
+      title: 'Ganesh Pooja',
+      hashtag: '#GaneshPooja',
+      time: '3:00 PM',
+      foodTime: 'Lunch · 12:30 PM',
+      image: 'assets/photos/ganesh-pooja.png',
+      details: "An auspicious pooja seeking Lord Ganesha's blessings",
+    },
+    {
+      date: '1st Feb 2027',
       title: 'Haldi Ceremony',
       hashtag: '#HaldiRangMaitriKevalSang',
-      time: '04:00 PKM',
+      time: '04:00 PM',
+      foodTime: 'Snacks · 4:00 PM',
       image: 'assets/photos/haldi.jpg',
       details: 'Colorful haldi ceremony with family blessings',
     },
@@ -165,6 +175,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Sangeet Ceremony',
       hashtag: '#SwingWithKeval&Maitri',
       time: '8:00 PM',
+      foodTime: 'Dinner · 7:00 PM',
       image: 'assets/photos/sangeet-night.png',
       details: 'An evening of lively performances and family moments',
     },
@@ -173,6 +184,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Wedding Ceremony',
       hashtag: '#KevalMaitriSaathVachan',
       time: '1:00 PM',
+      foodTime: 'Lunch · 12:00 PM',
       image: 'assets/photos/phere.png',
       details:
         'Blessings and rituals at Manish Aura Grand to share heartfelt vows',

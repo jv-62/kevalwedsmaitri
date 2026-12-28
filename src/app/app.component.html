@@ -9,7 +9,8 @@
   [style.left.%]="p.left"
   [style.animation-delay.s]="p.delay"
   [style.animation-duration.s]="p.duration"
->{{ p.emoji }}</span>
+  >{{ p.emoji }}</span
+>
 
 <div *ngIf="showEnvelope" class="envelope-overlay" (click)="openEnvelope()">
   <div class="envelope" aria-label="Open wedding invitation">
@@ -29,32 +30,49 @@
         <span>श्री गणेशाय नमः</span>
       </div>
 
+      <div class="hero-mantra">
+        <p class="mantra-title">{{ copy.mantra.title }}</p>
+        <br />
+        <p class="mantra-sanskrit">
+          <span *ngFor="let line of copy.mantra.lines; let last = last">
+            {{ line }}<br *ngIf="!last" />
+          </span>
+        </p>
+        <p class="mantra-translation">
+          <span *ngFor="let line of copy.mantra.translation; let last = last">
+            {{ line }}<br *ngIf="!last" />
+          </span>
+        </p>
+      </div>
+
       <div
         class="hero-copy"
         [class.has-guest]="guestName && guestName !== guestFallbackName"
       >
-        <p class="eyebrow">{{ copy.invitation.teaser }}</p>
-
-        <div
-          *ngIf="guestName && guestName !== guestFallbackName"
-          class="guest-greeting"
-        >
-          <span class="guest-sparkle" aria-hidden="true">✦</span>
-          <span class="guest-label">Celebrating with</span>
-          <strong>{{ guestName }}</strong>
-          <span class="guest-sparkle" aria-hidden="true">✦</span>
-        </div>
-
         <h1 class="couple-names vibes">
           {{ copy.invitation.couple.split(" & ")[0] }}
           <span>&</span>
           {{ copy.invitation.couple.split(" & ")[1] }}
         </h1>
 
+        <div
+          *ngIf="guestName && guestName !== guestFallbackName"
+          class="guest-greeting"
+        >
+          <span class="guest-sparkle" aria-hidden="true">✦</span>
+          <span class="guest-label">Dear,</span>
+          <strong>{{ guestName }}</strong>
+          <span class="guest-sparkle" aria-hidden="true">✦</span>
+        </div>
+
+        <p class="eyebrow">{{ copy.invitation.teaser }}</p>
+
         <p class="hero-note">
-          {{ guestName && guestName !== guestFallbackName
-            ? "We would be honoured to celebrate with you."
-            : copy.invitation.note }}
+          {{
+            guestName && guestName !== guestFallbackName
+              ? "We would be honoured to celebrate with you."
+              : copy.invitation.note
+          }}
         </p>
 
         <div class="date-pill" aria-label="Wedding date">
@@ -64,20 +82,6 @@
           <i></i>
           <span>2027</span>
         </div>
-      </div>
-
-      <div class="hero-mantra">
-        <p class="mantra-title">{{ copy.mantra.title }}</p>
-        <p class="mantra-sanskrit">
-          <span *ngFor="let line of copy.mantra.lines">
-            {{ line }}<br />
-          </span>
-        </p>
-        <p class="mantra-translation">
-          <span *ngFor="let line of copy.mantra.translation">
-            {{ line }}<br />
-          </span>
-        </p>
       </div>
     </section>
 
@@ -96,9 +100,11 @@
       </p>
 
       <div class="countdown-grid">
-        <div *ngFor="let item of countdownItems; let i = index"
-             class="scratch-tile"
-             [class.scratched]="scratchRevealed[i]">
+        <div
+          *ngFor="let item of countdownItems; let i = index"
+          class="scratch-tile"
+          [class.scratched]="scratchRevealed[i]"
+        >
           <canvas
             #scratchCanvas
             class="scratch-overlay"
@@ -164,6 +170,10 @@
             <p class="event-date">{{ event.date }}</p>
             <h3>{{ event.title }}</h3>
             <p class="event-time">{{ event.time }}</p>
+            <p class="event-food-time">
+              <span>Food</span>
+              {{ event.foodTime }}
+            </p>
             <p class="festivity-hashtag">{{ event.hashtag }}</p>
             <p class="festivity-details">{{ event.details }}</p>
           </div>
@@ -173,7 +183,11 @@
 
     <section class="venue-card animate-zoom-in">
       <div class="venue-map">
-        <img [src]="venue.image" [alt]="copy.venueSection.mapAlt" loading="lazy" />
+        <img
+          [src]="venue.image"
+          [alt]="copy.venueSection.mapAlt"
+          loading="lazy"
+        />
         <span class="venue-badge">Wedding Venue</span>
       </div>
       <div class="venue-content">
