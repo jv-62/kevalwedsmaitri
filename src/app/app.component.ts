@@ -166,7 +166,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Haldi Ceremony',
       hashtag: '#HaldiRangMaitriKevalSang',
       time: '04:00 PM',
-      foodTime: 'Snacks · 4:00 PM',
+      foodTime: '',
       image: 'assets/photos/haldi.jpg',
       details: 'Colorful haldi ceremony with family blessings',
     },
@@ -175,7 +175,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Sangeet Ceremony',
       hashtag: '#SwingWithKeval&Maitri',
       time: '8:00 PM',
-      foodTime: 'Dinner · 7:00 PM',
+      foodTime: '',
       image: 'assets/photos/sangeet-night.png',
       details: 'An evening of lively performances and family moments',
     },
@@ -184,13 +184,13 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       title: 'Wedding Ceremony',
       hashtag: '#KevalMaitriSaathVachan',
       time: '1:00 PM',
-      foodTime: 'Lunch · 12:00 PM',
+      foodTime: '',
       image: 'assets/photos/phere.png',
       details:
         'Blessings and rituals at Manish Aura Grand to share heartfelt vows',
     },
   ];
-  isPlaying = signal(false);
+  isPlaying = signal(true);
 
   constructor() {}
 
@@ -345,7 +345,6 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
   }
   closeEnvelope() {
     this.showEnvelope = false;
-    this.isPlaying.set(true);
   }
   openEnvelope() {
     this.closeEnvelope();

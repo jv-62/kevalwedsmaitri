@@ -130,7 +130,7 @@
 
       <div class="family-grid">
         <mat-card class="family-card">
-          <span class="family-monogram groom">G</span>
+          <span class="family-monogram groom">Groom</span>
           <div>
             <p class="family-kicker">{{ copy.families.groom.heading }}</p>
             <h3>{{ groomFamily.family }}</h3>
@@ -140,7 +140,7 @@
         </mat-card>
 
         <mat-card class="family-card">
-          <span class="family-monogram bride">B</span>
+          <span class="family-monogram bride">Bride</span>
           <div>
             <p class="family-kicker">{{ copy.families.bride.heading }}</p>
             <h3>{{ brideFamily.family }}</h3>
@@ -170,7 +170,7 @@
             <p class="event-date">{{ event.date }}</p>
             <h3>{{ event.title }}</h3>
             <p class="event-time">{{ event.time }}</p>
-            <p class="event-food-time">
+            <p class="event-food-time" *ngIf="event.foodTime">
               <span>Food</span>
               {{ event.foodTime }}
             </p>
