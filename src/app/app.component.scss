@@ -371,22 +371,16 @@
   box-shadow: 0 14px 35px rgba(78, 45, 40, 0.06) !important;
 }
 
-.family-monogram {
+.family-portrait {
   width: 68px;
   height: 68px;
-  display: grid;
-  place-items: center;
+  display: block;
   border-radius: 50%;
-  color: #fff;
-  font-family: "DM Sans", sans-serif;
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  white-space: nowrap;
+  object-fit: contain;
 }
 
-.family-monogram.groom { background: var(--plum); }
-.family-monogram.bride { background: var(--terracotta); }
+.family-portrait.groom { background: var(--plum); }
+.family-portrait.bride { background: var(--terracotta); }
 
 .family-kicker {
   margin: 0 0 4px;
@@ -655,7 +649,7 @@
   .family-grid,
   .festivity-grid { grid-template-columns: 1fr; }
   .family-card { grid-template-columns: 58px 1fr; padding: 20px; }
-  .family-monogram { width: 54px; height: 54px; font-size: 9px; }
+  .family-portrait { width: 54px; height: 54px; }
   .festivity-card:last-child { grid-column: auto; }
   .festivity-img-wrapper { height: 240px; }
   .venue-card {
