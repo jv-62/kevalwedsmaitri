@@ -174,7 +174,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       date: '1st Feb 2027',
       title: 'Sangeet Ceremony',
       hashtag: '#SwingWithKeval&Maitri',
-      time: '8:00 PM',
+      time: '7:30 PM',
       foodTime: 'Followed by Dinner',
       image: 'assets/photos/sangeet-night.png',
       details: 'An evening of lively performances and family moments',
@@ -183,7 +183,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
       date: '2nd Feb 2027',
       title: 'Wedding Ceremony',
       hashtag: '#KevalMaitriSaathVachan',
-      time: '1:00 PM',
+      time: '12:39 PM',
       foodTime: 'Followed by Lunch',
       image: 'assets/photos/phere.png',
       details:
@@ -220,7 +220,7 @@ export class AppComponent implements OnInit, OnDestroy, AfterViewInit {
   }
 
   startCountdown() {
-    const target = new Date('2027-02-02T13:00:00+05:30').getTime();
+    const target = new Date('2027-02-02T12:39:00+05:30').getTime();
     this.timer = setInterval(() => {
       const diff = target - Date.now();
       if (diff <= 0) {
